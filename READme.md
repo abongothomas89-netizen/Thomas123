@@ -1,6 +1,6 @@
 <!-- Glowing Top Border -->
 <p align="center">
-  <img src="https://i.imgur.com/dBaSKWF.gif" height="40" width="100%">
+  <img src="https://files.catbox.moe/uffies.jpeg/dBaSKWF.gif" height="40" width="100%">
 </p>
 
 <div align="center">
@@ -8,7 +8,7 @@
 <strong>WISHBOT</strong>
 <br>
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=50&pause=1000&color=33ff00&center=true&width=910&height=100&lines=WISHBOT;Predator+Bot;Made+By+Silent+Wolf" alt="Typing SVG" style="font-size: 50px;"/>
+  <img src="https://files.catbox.moe/uffies.jpeg?font=Orbitron&size=50&pause=1000&color=33ff00&center=true&width=910&height=100&lines=WISHBOT;Predator+Bot;Made+By+Silent+Wolf" alt="Typing SVG" style="font-size: 50px;"/>
 </a>
 
 <p align="center">
