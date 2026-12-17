@@ -45,9 +45,9 @@
 
 <br>
 
-[![GitHub stars](https://img.shields.io/github/stars/ abongothomas89-netizen/Thomas123?style=for-the-badge&color=darkgreen&cacheSeconds=300&v=wolf-bot)](https://github.com/abongothomas89-netizen/Thomas123/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/ abongothomas89-netizen/Thomas123?style=for-the-badge&color=darkgreen&cacheSeconds=300&v=wolf-bot)](https://github.com/abongothomas89-netizen/Thomas123/forks)
-[![GitHub repo size](https://img.shields.io/github/repo-size/ abongothomas89-netizen/Thomas123?style=for-the-badge&color=darkgreen&cacheSeconds=300&v=wolf-bot)](https://github.com/abongothomas89-netizen/Thomas123)
+[![GitHub stars](https://img.shields.io/github/stars/abongothomas89-netizen/Thomas123?style=for-the-badge&color=darkgreen&cacheSeconds=300&v=wolf-bot)](https://github.com/abongothomas89-netizen/Thomas123/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/abongothomas89-netizen/Thomas123?style=for-the-badge&color=darkgreen&cacheSeconds=300&v=wolf-bot)](https://github.com/abongothomas89-netizen/Thomas123/forks)
+[![GitHub repo size](https://img.shields.io/github/repo-size/abongothomas89-netizen/Thomas123?style=for-the-badge&color=darkgreen&cacheSeconds=300&v=wolf-bot)](https://github.com/abongothomas89-netizen/Thomas123)
 
 </div>
 
