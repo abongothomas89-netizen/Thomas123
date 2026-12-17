@@ -1,7 +1,7 @@
 {
   "name": "WISHBOT",
   "description": "Professional WhatsApp Bot with auto-session authentication",
-  "repository": "https://github.com/wolvarex-254/WOLF-BOT.git",
+  "repository": "https://github.com/abongothomas89-netizen/Thomas123.git",
   "build": {
     "builder": "NIXPACKS",
     "buildCommand": "npm install"

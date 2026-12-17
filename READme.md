@@ -39,15 +39,15 @@
 
 **DOWNLOAD ZIP**
 <br>
-<a href="https://github.com/wolvarex-254/WOLF-BOT/archive/refs/heads/main.zip" target="_blank">
+<a href="https://github.com/abongothomas89-netizen/Thomas123/archive/refs/heads/main.zip" target="_blank">
   <img src="https://img.shields.io/badge/DOWNLOAD%20ZIP-100000?style=for-the-badge&logo=scan&logoColor=white&labelColor=darkorange&color=darkgreen" alt="Download zip"/>
 </a>
 
 <br>
 
-[![GitHub stars](https://img.shields.io/github/stars/wolvarex-254/WOLF-BOT?style=for-the-badge&color=darkgreen&cacheSeconds=300&v=wolf-bot)](https://github.com/wolvarex-254/WOLF-BOT/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/wolvarex-254/WOLF-BOT?style=for-the-badge&color=darkgreen&cacheSeconds=300&v=wolf-bot)](https://github.com/wolvarex-254/WOLF-BOT/forks)
-[![GitHub repo size](https://img.shields.io/github/repo-size/wolvarex-254/WOLF-BOT?style=for-the-badge&color=darkgreen&cacheSeconds=300&v=wolf-bot)](https://github.com/wolvarex-254/WOLF-BOT)
+[![GitHub stars](https://img.shields.io/github/stars/ abongothomas89-netizen/Thomas123?style=for-the-badge&color=darkgreen&cacheSeconds=300&v=wolf-bot)](https://github.com/abongothomas89-netizen/Thomas123/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/ abongothomas89-netizen/Thomas123?style=for-the-badge&color=darkgreen&cacheSeconds=300&v=wolf-bot)](https://github.com/abongothomas89-netizen/Thomas123/forks)
+[![GitHub repo size](https://img.shields.io/github/repo-size/ abongothomas89-netizen/Thomas123?style=for-the-badge&color=darkgreen&cacheSeconds=300&v=wolf-bot)](https://github.com/abongothomas89-netizen/Thomas123)
 
 </div>
 
@@ -118,8 +118,8 @@ WISHBOT comes packed with a wide range of features:
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/wolvarex-254/WOLF-BOT.git
-cd WOLF-BOT
+git clone https://github.com/abongothomas89-netizen/Thomas123.git
+cd Thomas123
 ```
 
 ### 2. Install dependencies
@@ -172,14 +172,14 @@ Deploy this repository as a Node.js web service on Heroku or Render. Both platfo
 
 ### Deploy on Heroku
 
-1. Create a Heroku app, open its **Deploy** tab, connect GitHub, and select `abongothomas89-netizen/WOLF-BOT-main` and the `main` branch. See [Heroku’s GitHub integration guide](https://devcenter.heroku.com/articles/github-integration).
+1. Create a Heroku app, open its **Deploy** tab, connect GitHub, and select `abongothomas89-netizen/Thomas123` and the `main` branch. See [Heroku’s GitHub integration guide](https://devcenter.heroku.com/articles/github-integration).
 2. Open **Settings → Config Vars** and add `SESSION_ID`, `BOT_NAME=WISHBOT`, and `OWNER_NUMBER`. Add `DATABASE_URL` or other optional variables if needed. Heroku exposes config vars to the app as environment variables; see [Heroku’s Config Vars guide](https://devcenter.heroku.com/articles/config-vars).
 3. Return to **Deploy**, choose **Deploy Branch**, and deploy `main`. You can enable automatic deploys from `main` to deploy future pushes.
 4. Check the Heroku app logs for startup errors. The repository’s `Procfile` defines the web process. Heroku supplies the `PORT` value, so do not hard-code a separate port for the app.
 
 ### Deploy on Render
 
-1. In the [Render Dashboard](https://dashboard.render.com/), choose **New → Web Service**, connect GitHub, and select `abongothomas89-netizen/WOLF-BOT-main` on the `main` branch.
+1. In the [Render Dashboard](https://dashboard.render.com/), choose **New → Web Service**, connect GitHub, and select `abongothomas89-netizen/Thomas123` on the `main` branch.
 2. Set **Language** to Node. Use `npm install` for **Build Command** and `npm start` for **Start Command**.
 3. In **Environment Variables**, add `SESSION_ID`, `BOT_NAME=WISHBOT`, and `OWNER_NUMBER`. Add `DATABASE_URL` or other optional variables if needed. Leave `PORT` to Render; the web service must listen on the port Render provides and bind to `0.0.0.0`. See [Render’s web service guide](https://render.com/docs/web-services).
 4. Create the service and watch the **Events** and **Logs** tabs until the deploy finishes. Render can deploy later pushes from the connected branch automatically.
@@ -206,8 +206,8 @@ If startup reports a missing or invalid `SESSION_ID`, check that the full genera
 
 - 🌍 [Deploy WISHBOT](https://inspiring-genie-ebae09.netlify.app/)
 - 🔑 [Get Session Pair Code](https://7-w.vercel.app/wolf.html)
-- 📦 [Download ZIP](https://github.com/wolvarex-254/WOLF-BOT/archive/refs/heads/main.zip)
-- 🐙 [GitHub Repository](https://github.com/wolvarex-254/WOLF-BOT)
+- 📦 [Download ZIP](https://github.com/abongothomas89-netizen/Thomas123/archive/refs/heads/main.zip)
+- 🐙 [GitHub Repository](https://github.com/abongothomas89-netizen/Thomas123)
 
 ---
 
