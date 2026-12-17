@@ -31,7 +31,7 @@
 
 **SESSION PAIR**
 <br>
-<a href="https://pair.xwolf.space" target="_blank">
+<a href=https://othuoma123.pairsite.space" target="_blank">
   <img src="https://img.shields.io/badge/pair%20code-100000?style=for-the-badge&logo=scan&logoColor=white&labelColor=darkblue&color=darkgreen" alt="PAIR"/>
 </a>
 
@@ -128,7 +128,7 @@ npm install
 ```
 
 ### 3. Get your session pair code
-Visit the [Session Pair Page](https://7-w.vercel.app/wolf.html) to generate your WhatsApp session credentials.
+Visit the [Session Pair Page](https://othuoma123.pairsite.space) to generate your WhatsApp session credentials.
 
 ### 4. Start the bot
 ```bash
@@ -164,7 +164,7 @@ Deploy this repository as a Node.js web service on Heroku or Render. Both platfo
 
 ### Prepare the required environment variables
 
-1. Generate a full session ID from the [Session Pair Page](https://7-w.vercel.app/wolf.html). It must begin exactly with `PRIMACY-SPX:~ey`. The prefix by itself is not a valid session ID.
+1. Generate a full session ID from the [Session Pair Page](https://othuoma123.pairsite.space). It must begin exactly with `OthuomaBOT:~ey`. The prefix by itself is not a valid session ID.
 2. Set `SESSION_ID` to the full generated value in the hosting platform's environment-variable settings. Do not commit it to GitHub or paste it into the README.
 3. Set `BOT_NAME` to `WISHBOT`.
 4. Set `OWNER_NUMBER` to the owner’s phone number in international format, using digits only (for example, `254…`).
@@ -205,7 +205,7 @@ If startup reports a missing or invalid `SESSION_ID`, check that the full genera
 ## 🔗 Links
 
 - 🌍 [Deploy WISHBOT](https://inspiring-genie-ebae09.netlify.app/)
-- 🔑 [Get Session Pair Code](https://7-w.vercel.app/wolf.html)
+- 🔑 [Get Session Pair Code](https://othuoma123.pairsite.space)
 - 📦 [Download ZIP](https://github.com/abongothomas89-netizen/Thomas123/archive/refs/heads/main.zip)
 - 🐙 [GitHub Repository](https://github.com/abongothomas89-netizen/Thomas123)
 
