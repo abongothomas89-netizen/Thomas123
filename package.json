@@ -1,8 +1,9 @@
 {
-  "name": "WOLFBOT",
+  "name": "wishbot",
   "version": "1.1.7",
-  "description": "Professional WhatsApp bot with autosession authentication.",
+  "description": "Professional WISHBOT WhatsApp bot with autosession authentication.",
   "keywords": [
+    "wishbot",
     "whatsapp",
     "bot",
     "baileys",

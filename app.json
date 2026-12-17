@@ -1,8 +1,8 @@
 {
-  "name": "WOLFBOT",
+  "name": "WISHBOT",
   "description": "Professional WhatsApp Bot with auto-session authentication",
   "logo": "https://i.ibb.co/zWGkw7Jz/767022de0778.png",
-  "keywords": ["whatsapp", "bot", "wolfbot", "baileys", "session"],
+  "keywords": ["whatsapp", "bot", "wishbot", "baileys", "session"],
   "repository": "https://github.com/wolvarex-254/WOLF-BOT.git",
   "scripts": {
     "start": "node --no-warnings --experimental-global-webcrypto index.js"
@@ -12,6 +12,11 @@
       "description": "REQUIRED: Your WhatsApp session ID. Must begin with 'PRIMACY-SPX:~ey'",
       "value": "",
       "required": true
+    },
+    "BOT_NAME": {
+      "description": "OPTIONAL: Display name for the bot.",
+      "value": "WISHBOT",
+      "required": false
     },
     "DATABASE_URL": {
       "description": "OPTIONAL: PostgreSQL connection string for persistent storage. Supports Heroku Postgres, Supabase, Neon, Railway, etc. Format: postgres://user:password@host:5432/dbname?sslmode=require — Leave blank to run on SQLite only.",
@@ -44,7 +49,7 @@
       "required": false
     },
     "APIX_API_KEY": {
-      "description": "OPTIONAL: APIX AI and media API key. Users may provide their own key; when blank, WolfBot uses its built-in APIX fallback key.",
+      "description": "OPTIONAL: APIX AI and media API key. Users may provide their own key; when blank, WISHBOT uses its built-in APIX fallback key.",
       "value": "",
       "required": false
     }

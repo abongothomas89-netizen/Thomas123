@@ -1,5 +1,5 @@
 {
-  "name": "Silent WolfBot",
+  "name": "WISHBOT",
   "description": "Professional WhatsApp Bot with auto-session authentication",
   "repository": "https://github.com/wolvarex-254/WOLF-BOT.git",
   "build": {
@@ -15,6 +15,11 @@
     "SESSION_ID": {
       "description": "REQUIRED: Your session ID. Must begin with 'PRIMACY-SPX:~ey'",
       "required": true
+    },
+    "BOT_NAME": {
+      "description": "OPTIONAL: Display name for the bot.",
+      "value": "WISHBOT",
+      "required": false
     }
   }
 }

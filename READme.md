@@ -5,14 +5,14 @@
 
 <div align="center">
 
-<strong>🐺 𝕎𝕆𝕃𝔽 𝔹𝕆𝕋</strong>
+<strong>WISHBOT</strong>
 <br>
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=50&pause=1000&color=33ff00&center=true&width=910&height=100&lines=WOLFBOT;Predator+Bot;Made+By+Silent+Wolf" alt="Typing SVG" style="font-size: 50px;"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=50&pause=1000&color=33ff00&center=true&width=910&height=100&lines=WISHBOT;Predator+Bot;Made+By+Silent+Wolf" alt="Typing SVG" style="font-size: 50px;"/>
 </a>
 
 <p align="center">
-  <img style="width: 500px; height: 500px; border-radius: 20px; box-shadow: 0 0 30px #00ff00, 0 0 50px rgba(0, 255, 0, 0.3);" src="https://i.ibb.co/KjMFtjGx/wolfbot.png" alt="Wolf Bot — Silent Wolf WhatsApp Bot" />
+  <img style="width: 500px; height: 500px; border-radius: 20px; box-shadow: 0 0 30px #00ff00, 0 0 50px rgba(0, 255, 0, 0.3);" src="https://i.ibb.co/KjMFtjGx/wolfbot.png" alt="WISHBOT — Silent Wolf WhatsApp Bot" />
 </p>
 
 <p align="center" style="color: #00ff00; text-shadow: 0 0 5px #00ff00;">
@@ -21,10 +21,10 @@
 
 <br>
 
-**DEPLOY WOLFBOT**
+**DEPLOY WISHBOT**
 <br>
 <a href="https://courageous-alpaca-0e1682.netlify.app/dash.html" target="_blank">
-  <img src="https://img.shields.io/badge/DEPLOY%20WOLFBOT-100000?style=for-the-badge&logo=heroku&logoColor=white&labelColor=darkgreen&color=darkgreen" alt="DEPLOY WOLFBOT"/>
+  <img src="https://img.shields.io/badge/DEPLOY%20WISHBOT-100000?style=for-the-badge&logo=heroku&logoColor=white&labelColor=darkgreen&color=darkgreen" alt="DEPLOY WISHBOT"/>
 </a>
 
 <br>
@@ -53,9 +53,9 @@
 
 ---
 
-## What is WOLFBOT?
+## What is WISHBOT?
 
-**WOLFBOT** (also known as **Silent Wolf**) is a powerful, fully-featured WhatsApp automation bot built by **Silent Wolf**. It runs on **Node.js** using the **wolfsocket** library a baileys fork maintained under WOLF TECH and is designed for both personal use and group management. Whether you need AI-powered chat responses, media downloads, group moderation, or automated status reactions — WOLFBOT handles it all silently and efficiently.
+**WISHBOT** is a powerful, fully featured WhatsApp automation bot built by **Silent Wolf**. It runs on **Node.js** using the **wolfsocket** library a baileys fork maintained under WOLF TECH and is designed for both personal use and group management. Whether you need AI-powered chat responses, media downloads, group moderation, or automated status reactions — WISHBOT handles it all silently and efficiently.
 
 > Silent Wolf WhatsApp Bot — fast, intelligent, and always watching.
 
@@ -64,28 +64,28 @@
 ## 📸 Screenshots
 
 <p align="center">
-  <img src="https://i.ibb.co/67Z2nYv9/upload-1775955037014-74c8121c-jpg.jpg" alt="WOLFBOT WhatsApp Bot Menu" width="220"/>
+  <img src="https://i.ibb.co/67Z2nYv9/upload-1775955037014-74c8121c-jpg.jpg" alt="WISHBOT WhatsApp Bot Menu" width="220"/>
   &nbsp;
-  <img src="https://i.ibb.co/N6SX8NGj/upload-1775955328532-68ad9c6f-jpg.jpg" alt="WOLFBOT Ping Command" width="220"/>
+  <img src="https://i.ibb.co/N6SX8NGj/upload-1775955328532-68ad9c6f-jpg.jpg" alt="WISHBOT Ping Command" width="220"/>
   &nbsp;
-  <img src="https://i.ibb.co/Nndx7X27/upload-1775955392446-1428e261-jpg.jpg" alt="WOLFBOT Uptime Command" width="220"/>
+  <img src="https://i.ibb.co/Nndx7X27/upload-1775955392446-1428e261-jpg.jpg" alt="WISHBOT Uptime Command" width="220"/>
 </p>
 <p align="center">
-  <img src="https://i.ibb.co/fG4L2f6Z/upload-1775954993959-0bc0a5f9-jpg.jpg" alt="WOLFBOT AI Music Generator" width="220"/>
+  <img src="https://i.ibb.co/fG4L2f6Z/upload-1775954993959-0bc0a5f9-jpg.jpg" alt="WISHBOT AI Music Generator" width="220"/>
   &nbsp;
-  <img src="https://i.ibb.co/84KJgJ8Z/upload-1775954974332-f1651ae8-jpg.jpg" alt="WOLFBOT AI Music Generator in Progress" width="220"/>
+  <img src="https://i.ibb.co/84KJgJ8Z/upload-1775954974332-f1651ae8-jpg.jpg" alt="WISHBOT AI Music Generator in Progress" width="220"/>
   &nbsp;
-  <img src="https://i.ibb.co/W1GDxQD/Screenshot-2026-04-29-092320.png" alt="WOLFBOT Logs" width="220"/>
+  <img src="https://i.ibb.co/W1GDxQD/Screenshot-2026-04-29-092320.png" alt="WISHBOT Logs" width="220"/>
 </p>
 <p align="center">
-  <img src="https://i.ibb.co/tpfXtxxZ/upload-1777476964351-02052e4b-jpg.jpg" alt="WOLFBOT Success connection on windows" width="220"/>
+  <img src="https://i.ibb.co/tpfXtxxZ/upload-1777476964351-02052e4b-jpg.jpg" alt="WISHBOT Success connection on windows" width="220"/>
 </p>
 
 ---
 
 ## ✨ Features
 
-WOLFBOT comes packed with a wide range of features:
+WISHBOT comes packed with a wide range of features:
 
 - **AI Commands** — ChatGPT, Gemini, Grok, DeepSeek, Copilot, Claude AI, Mistral, Blackbox, WormGPT, and many more
 - **Group Management** — add, kick, promote, demote, mute, warn, ban, antilink, antileave, welcome/goodbye messages
@@ -166,13 +166,14 @@ Deploy this repository as a Node.js web service on Heroku or Render. Both platfo
 
 1. Generate a full session ID from the [Session Pair Page](https://7-w.vercel.app/wolf.html). It must begin exactly with `PRIMACY-SPX:~ey`. The prefix by itself is not a valid session ID.
 2. Set `SESSION_ID` to the full generated value in the hosting platform's environment-variable settings. Do not commit it to GitHub or paste it into the README.
-3. Set `OWNER_NUMBER` to the owner’s phone number in international format, using digits only (for example, `254…`).
-4. Optionally set `DATABASE_URL` if you use an external PostgreSQL database. Other optional settings are listed in [`.env.example`](.env.example).
+3. Set `BOT_NAME` to `WISHBOT`.
+4. Set `OWNER_NUMBER` to the owner’s phone number in international format, using digits only (for example, `254…`).
+5. Optionally set `DATABASE_URL` if you use an external PostgreSQL database. Other optional settings are listed in [`.env.example`](.env.example).
 
 ### Deploy on Heroku
 
 1. Create a Heroku app, open its **Deploy** tab, connect GitHub, and select `abongothomas89-netizen/WOLF-BOT-main` and the `main` branch. See [Heroku’s GitHub integration guide](https://devcenter.heroku.com/articles/github-integration).
-2. Open **Settings → Config Vars** and add `SESSION_ID` and `OWNER_NUMBER`. Add `DATABASE_URL` or other optional variables if needed. Heroku exposes config vars to the app as environment variables; see [Heroku’s Config Vars guide](https://devcenter.heroku.com/articles/config-vars).
+2. Open **Settings → Config Vars** and add `SESSION_ID`, `BOT_NAME=WISHBOT`, and `OWNER_NUMBER`. Add `DATABASE_URL` or other optional variables if needed. Heroku exposes config vars to the app as environment variables; see [Heroku’s Config Vars guide](https://devcenter.heroku.com/articles/config-vars).
 3. Return to **Deploy**, choose **Deploy Branch**, and deploy `main`. You can enable automatic deploys from `main` to deploy future pushes.
 4. Check the Heroku app logs for startup errors. The repository’s `Procfile` defines the web process. Heroku supplies the `PORT` value, so do not hard-code a separate port for the app.
 
@@ -180,8 +181,18 @@ Deploy this repository as a Node.js web service on Heroku or Render. Both platfo
 
 1. In the [Render Dashboard](https://dashboard.render.com/), choose **New → Web Service**, connect GitHub, and select `abongothomas89-netizen/WOLF-BOT-main` on the `main` branch.
 2. Set **Language** to Node. Use `npm install` for **Build Command** and `npm start` for **Start Command**.
-3. In **Environment Variables**, add `SESSION_ID` and `OWNER_NUMBER`. Add `DATABASE_URL` or other optional variables if needed. Leave `PORT` to Render; the web service must listen on the port Render provides and bind to `0.0.0.0`. See [Render’s web service guide](https://render.com/docs/web-services).
+3. In **Environment Variables**, add `SESSION_ID`, `BOT_NAME=WISHBOT`, and `OWNER_NUMBER`. Add `DATABASE_URL` or other optional variables if needed. Leave `PORT` to Render; the web service must listen on the port Render provides and bind to `0.0.0.0`. See [Render’s web service guide](https://render.com/docs/web-services).
 4. Create the service and watch the **Events** and **Logs** tabs until the deploy finishes. Render can deploy later pushes from the connected branch automatically.
+
+### Set the menu graphic
+
+After the bot is connected, send this command from the owner WhatsApp account:
+
+```text
+.setmenuimage https://files.catbox.moe/uffies.jpeg
+```
+
+If the bot uses a prefix other than `.`, replace the leading dot with that prefix. The command is owner-only and downloads the image URL for use in the menu.
 
 ### Keep bot data and credentials safe
 
@@ -193,7 +204,7 @@ If startup reports a missing or invalid `SESSION_ID`, check that the full genera
 
 ## 🔗 Links
 
-- 🌍 [Deploy WOLFBOT](https://inspiring-genie-ebae09.netlify.app/)
+- 🌍 [Deploy WISHBOT](https://inspiring-genie-ebae09.netlify.app/)
 - 🔑 [Get Session Pair Code](https://7-w.vercel.app/wolf.html)
 - 📦 [Download ZIP](https://github.com/wolvarex-254/WOLF-BOT/archive/refs/heads/main.zip)
 - 🐙 [GitHub Repository](https://github.com/wolvarex-254/WOLF-BOT)
@@ -206,7 +217,7 @@ If startup reports a missing or invalid `SESSION_ID`, check that the full genera
 </p>
 
 <p align="center">
-  <strong><span style="color:#00ff41">WOLF</span>BOT by <span style="color:#00ff41">Silent Wolf</span></strong>
+  <strong>WISHBOT by <span style="color:#00ff41">Silent Wolf</span></strong>
   <br>
-  <sub>POWERED BY WOLF TECH — Silent Wolf WhatsApp Bot (WOLFBOT) © 2026</sub>
+  <sub>POWERED BY WOLF TECH — Silent Wolf WhatsApp Bot (WISHBOT) © 2026</sub>
 </p>

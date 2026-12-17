@@ -29,7 +29,7 @@ kill_timeout   = '30s'
   PORT     = '3000'
 
   OWNER_NUMBER = '254183570053'
-  BOT_NAME     = 'WOLFBOT'
+  BOT_NAME     = 'WISHBOT'
   BOT_PREFIX   = '.'
   BOT_MODE     = 'public'
   BOT_TIMEZONE = 'UTC'
